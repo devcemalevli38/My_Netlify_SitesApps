@@ -22,7 +22,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           USER="devcemalevli38"
-          REPOS=("TelePlay" "Mottoverse")
+          REPOS=("TelePlay" "Mottoverse" "VolumeBoosterExt")
           
           echo "[]" > myprojects.json
 
