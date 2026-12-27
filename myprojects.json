@@ -89,6 +89,10 @@
       {
         "file_name": "VolumeBoosterExt-firefox.zip",
         "download_url": "https://github.com/devcemalevli38/VolumeBoosterExt/releases/download/V1/VolumeBoosterExt-firefox.zip"
+      },
+      {
+        "file_name": "VolumeBoosterExtV1.zip",
+        "download_url": "https://github.com/devcemalevli38/VolumeBoosterExt/releases/download/V1/VolumeBoosterExtV1.zip"
       }
     ]
   }
