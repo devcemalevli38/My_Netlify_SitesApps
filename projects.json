@@ -258,16 +258,16 @@
   {
     "name": "index.html",
     "path": "index.html",
-    "sha": "87e9b8f9810414df8bf786c84d452de69673cb12",
-    "size": 35506,
+    "sha": "d196975d5095f4331321e8e7873c27ab9194b9a2",
+    "size": 35484,
     "url": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/contents/index.html?ref=main",
     "html_url": "https://github.com/devcemalevli38/My_Netlify_SitesApps/blob/main/index.html",
-    "git_url": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/git/blobs/87e9b8f9810414df8bf786c84d452de69673cb12",
+    "git_url": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/git/blobs/d196975d5095f4331321e8e7873c27ab9194b9a2",
     "download_url": "https://raw.githubusercontent.com/devcemalevli38/My_Netlify_SitesApps/main/index.html",
     "type": "file",
     "_links": {
       "self": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/contents/index.html?ref=main",
-      "git": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/git/blobs/87e9b8f9810414df8bf786c84d452de69673cb12",
+      "git": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/git/blobs/d196975d5095f4331321e8e7873c27ab9194b9a2",
       "html": "https://github.com/devcemalevli38/My_Netlify_SitesApps/blob/main/index.html"
     }
   },
@@ -386,16 +386,16 @@
   {
     "name": "projects.json",
     "path": "projects.json",
-    "sha": "2a0524cb1453fad4bb09f8d802d65c471a6d1d6f",
+    "sha": "fe2e1dd3f43ddd86778be65a02630ba20f0a8fad",
     "size": 35197,
     "url": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/contents/projects.json?ref=main",
     "html_url": "https://github.com/devcemalevli38/My_Netlify_SitesApps/blob/main/projects.json",
-    "git_url": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/git/blobs/2a0524cb1453fad4bb09f8d802d65c471a6d1d6f",
+    "git_url": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/git/blobs/fe2e1dd3f43ddd86778be65a02630ba20f0a8fad",
     "download_url": "https://raw.githubusercontent.com/devcemalevli38/My_Netlify_SitesApps/main/projects.json",
     "type": "file",
     "_links": {
       "self": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/contents/projects.json?ref=main",
-      "git": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/git/blobs/2a0524cb1453fad4bb09f8d802d65c471a6d1d6f",
+      "git": "https://api.github.com/repos/devcemalevli38/My_Netlify_SitesApps/git/blobs/fe2e1dd3f43ddd86778be65a02630ba20f0a8fad",
       "html": "https://github.com/devcemalevli38/My_Netlify_SitesApps/blob/main/projects.json"
     }
   },
